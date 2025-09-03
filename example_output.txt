@@ -1,0 +1,8 @@
+Conversion rates:
+Group A: 12.02% (598/4975)
+Group B: 14.89% (755/5075)
+
+A/B Test Results:
+Z-statistic: -2.6463
+P-value: 0.0081
+Result: Statistically significant difference between groups.
